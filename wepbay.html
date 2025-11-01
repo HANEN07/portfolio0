@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>hanen D</title>
+    <link rel="stylesheet" href="wep2.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+  
+  <header>
+    <div class="logo">
+    <img width="15%" src="jjjjjy.png" alt="Logo">
+    </div>
+   <nav class="navigation">
+    <a href="#Home">Home</a>
+     <a href="#About us">About us</a>
+     <a href="#Our products">Our products</a>
+     <a href="#Communication">Communication</a>
+   </nav>
+    <div class="login_signup_btns">
+    <a href="#" class="btn">login<i class="fa-solid fa-arrow-right-to-bracket"></i></a>
+    <a href="#" class="btn">sign up<i class="fa-solid fa-user-plus"></i></a>
+    </div>
+    
+    <div class="header_icons">
+  <div class="icon">
+    <i class="fa-solid fa-heart"></i><span class="count count_favourite">0</span>
+  </div>
+  <div class="icon">
+    <i class="fa-solid fa-basket-shopping"></i><span class="count count_item_header">0</span>
+  </div>
+</div>
+
+ 
+
+
+
+
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+      font-family: "Roboto Condensed", sans-serif;
+      padding: 0;
+      margin: 0;
+      box-sizing: border-box;
+}
+
+body{
+    background-image: url(2626338.jpg);
+    background-repeat: no-repeat;
+    background-size:cover;
+    
+}
+
+header{
+background-image:linear-gradient(to right,  rgba(69, 82, 82, 0.191),rgba(173, 167, 233, 0.431));
+ backdrop-filter: blur(100px);
+  width: 100%;
+  z-index: 999;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  padding: 10px 40px;
+
+   
+    
+}
+
+header .logo{
+  font-size: 1.8em;
+  font-weight: bold;
+  color: #fff;
+  text-decoration: none;
+}
+
+header .navigation a{
+    color: #c6c6cd;
+    text-decoration: none;
+    font-size: 1,7em;
+    font-weight: 400;
+    padding-left: 40px;
+
+}
+
+header .navigation a:hover{
+    color: #5d52c4;
+}
+
+.login_signup_btns .btn{
+    color: #cccbd6;
+
+
+}
+
+
+
+.header_icons {
+  display: flex;
+  align-items: center;
+  gap: 20px; 
+}
+
+.header_icons .icon {
+  position: relative;
+}
+
+.header_icons i {
+  color: #c8c3d7;
+  font-size: 1.5em;
+}
+
+
+.header_icons .count {
+  position: absolute;
+  top: -8px;  
+  right: -10px; 
+  background-color: white; 
+  color: black;
+  font-size: 0.7em;
+  border-radius: 50%;
+  width: 18px;
+  height: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+}
+
+
+.form{
+    width: 100%;
+    min-height: 100vh;
+   background-image:linear-gradient(to right,  rgba(52, 47, 60, 0.905),rgb(173, 167, 233));
+   color: #fff;
+   position: relative;
+}
+
+.box{
+     background-image:linear-gradient(to right, rgba(43, 36, 58, 0.613),rgb(102, 72, 139)), url(rm222batch5-mind-25.jpg);
+     background-size: cover;
+     background-repeat: no-repeat;
+    padding: 50px 80px; 
+    width: 600px;
+    position: absolute;
+    top:55%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    text-align: center;
+    border-radius: 15px;
+    border: 10px solid rgba(125, 114, 128, 0.485);
+    box-sizing: border-box;
+}
+
+label{
+    margin-right: 70%;
+    font-weight: bold;
+}
+
+input{
+    width: 100%;
+    padding: 10px 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 10px;
+    border-radius: 15px;
+    background: transparent;
+    border: 2px solid #fff;
+    outline: 0;
+    font-size: 15px;
+    color: #fff;
+}
+button{
+    width: 50%;
+    padding: 14px 0;
+    color: #fdfdfd;
+    
+    font-size: 20px;
+    border: 1px solid #efefef;
+    border-radius: 6px;
+    margin-top: 30px;
+    cursor: pointer;
+    transition: background 0.5s;
+}
+button:hover{
+    background:linear-gradient(to right,  rgba(69, 82, 82, 0.191),rgba(173, 167, 233, 0.431)); 
+
+}
+
+h3{
+    color:rgb(254, 254, 254) ;
+    text-shadow: 1px 1px 1px rgb(50, 50, 50);
+}
+
+
+.alert{
+    width: 350px;
+    background: #fff;
+    border-radius: 6px;
+    position: absolute;
+    top:50%;
+    left: 50%;
+    transform: translate(-50%,-50%)scale(0.1);
+    text-align: center;
+    padding: 0 30px 30px;
+    color: #fff;
+    visibility: hidden;
+    transition: transform 0.4s, top 0.4s;
+}
+
+form label{
+  color: #eeeeee;
+}
+
+.open-alert{
+    visibility: visible;
+    top:50%;
+    transform: translate(-50%,-50%) scale(1);
+}
+
+.alert img{
+    width: 40%;
+    margin-top: -50px;
+    border-radius: 50%;
+    box-shadow: 0 2px 5px rgb(0, 0, 0, 0.2);
+}
+
+.alert h2{
+    font-size: 38px;
+    font-weight: 500;
+    margin: 30px 0 10px;
+    color: rgb(72, 72, 72);
+    
+}
+.alert button{
+width: 100%;
+margin-top: 50px;
+padding: 10px 0;
+background: #6fd649;
+color: #fff;
+border: 0;
+outline: none;
+font-size: 18px;
+border-radius: 4px;
+cursor: pointer;
+box-shadow: 0 5px 5px rgba(0, 0, 0, 0.353);
+
+
+}
+
+.alert p{
+    color: black;
+    
+}
+
+.box button {
+  color: #eeeeee;
+}
+
+
+</style>
+ </header>
+
+
+
+
+<div class="box">
+    <h3>Enter Your Name :</h3>
+    <br>
+    <form>
+        <label>User Name :</label>
+        <br>
+        <input type="text" placeholder="your name">
+        <br>
+        <label>Your ID Card :</label>
+        <br>
+        <input type="password" placeholder="Your password">
+        <br>
+        
+    </form>
+
+    <button type="submit"class="btn"onclick="openalert()">Enroll</button>
+
+    <div class="alert" id="alert">
+        <img src="accept_10948134.png">
+        <h2>Thank You!</h2>
+        <p>You Will Receive Your order in a few Minutes</p>
+        <button type="button"onclick="closealert()">OK</button>
+    </div>
+</div>
+
+
+
+
+
+
+
+
+
+<script>
+      
+  let alertBox = document.getElementById("alert");
+
+function openalert() {
+    alertBox.classList.add("open-alert");
+}
+
+function closealert() {
+    alertBox.classList.remove("open-alert");
+}
+
+
+</script>
+
+</body>
+</html>

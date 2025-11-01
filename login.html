@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>تسجيل دخول</title>
+    <link rel="stylesheet" href="">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+  
+  <header>
+   
+  
+ 
+    <div class="logo">
+    <img width="15%" src="jjjjjy.png" alt="Logo">
+    </div>
+   <nav class="navigation">
+    <a href="#Home">Home</a>
+     <a href="#About us">About us</a>
+     <a href="#Our products">Our products</a>
+     <a href="#Communication">Communication</a>
+   </nav>
+  
+    <div class="header_icons">
+  <div class="icon">
+    <i class="fa-solid fa-heart"></i><span class="count count_favourite">0</span>
+  </div>
+<div class="icon">
+  <a href="wepstyle2card.html" class="cart-link">
+    <i class="fa-solid fa-basket-shopping"></i>
+    <span class="count count_item_header">0</span>
+  </a>
+</div>
+
+
+ 
+
+
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+      font-family: "Roboto Condensed", sans-serif;
+      padding: 0;
+      margin: 0;
+      box-sizing: border-box;
+}
+
+body{
+    background-image: url(ede90800-3eb2-48d2-96f2-8cf04effd44c.jpg);
+    background-repeat: no-repeat;
+    background-size:cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+   
+    
+}
+
+header{
+background-image:linear-gradient(to right,  rgba(69, 82, 82, 0.191),rgba(173, 167, 233, 0.431));
+ backdrop-filter: blur(100px);
+  width: 100%;
+  z-index: 999;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  padding: 10px 40px;
+
+   
+    
+}
+
+header .logo{
+  font-size: 1.8em;
+  font-weight: bold;
+  color: #fff;
+  text-decoration: none;
+}
+
+header .navigation a{
+    color: #c6c6cd;
+    text-decoration: none;
+    font-size: 1,7em;
+    font-weight: 400;
+    padding-left: 40px;
+
+}
+
+header .navigation a:hover{
+    color: #5d52c4;
+}
+
+
+
+
+
+.header_icons {
+  display: flex;
+  align-items: center;
+  gap: 20px; 
+}
+
+
+.header_icons .icon {
+  position: relative;
+}
+
+
+.header_icons .icon a {
+  color: inherit;
+  text-decoration: none;
+  position: relative;
+  display: inline-block;
+}
+
+
+.header_icons i {
+  color: #c8c3d7;
+  font-size: 1.5em;
+  transition: color 0.3s ease;
+}
+
+.header_icons .icon a:hover i {
+  color: #7d6fb3; 
+}
+
+.header_icons .count {
+  position: absolute;
+  top: -8px;  
+  right: -10px; 
+  background-color: white; 
+  color: black;
+  font-size: 0.7em;
+  border-radius: 50%;
+  width: 18px;
+  height: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  box-shadow: 0 0 5px rgba(0,0,0,0.2);
+}
+
+
+
+
+
+.login-sign{
+  position: relative;
+  width: 750px;
+  height: 450px;
+  background-image:linear-gradient(to right, rgba(61, 30, 108, 0.643)40%,rgba(90, 33, 170, 0.41)),url(hjhjhjh.jpg);
+  background-size: cover;
+  border: 1px solid rgba(128, 115, 139, 0.602);
+  box-shadow: 3px 5px 20px inset rgba(202, 197, 205, 0.277);
+}
+
+.login-sign .form-box{
+
+  position: absolute;
+  top: 0;
+  width: 50%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.form-box h2{
+  font-size: 32px;
+  color: azure;
+  text-align: center;
+    text-shadow: 1px 3px 3px rgba(69, 69, 69, 0.445);
+}
+.form-box .input-box{
+  position: relative;
+  width: 100%;
+  height: 50px;
+  margin: 25px 0;
+}
+
+.input-box input{
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  border: none;
+  outline: none;
+  padding-right: 23px;
+  font-size: 16px;
+  color: blanchedalmond;
+  border-bottom: 2px solid #fff;
+}
+
+.input-box label{
+  position: absolute;
+  top: 50%;
+  left: 0;
+  transform: translateY(-50%);
+  font-size: 16px;
+  color: beige;
+  pointer-events: none;
+  text-shadow: 1px 3px 3px rgba(69, 69, 69, 0.445);
+}
+
+.input-box input:focus~label,
+.input-box input:valid~label{
+  top:-5px;
+  color: rgb(199, 149, 206);
+}
+
+
+.input-box i{
+  position: absolute;
+  top:50%;
+  right:0 ;
+  transform: translateY(-50%);
+  font-size: 18px;
+  color: #fff;
+    text-shadow: 1px 3px 3px rgba(69, 69, 69, 0.23);
+}
+
+.btn{
+  position: relative;
+  width: 100%;
+  height: 17%;
+  background-color: rgba(250, 235, 215, 0.103);
+  border: 2px solid #ffffffba;
+  outline:none;
+  border-radius: 40px;
+  cursor: pointer;
+  font-size: 16px;
+  box-shadow: 1px 1px 10px inset rgba(255, 235, 205, 0.861);
+  color: #fff;
+  font-weight: 600;
+}
+
+.form-box .logreg-link{
+  font-size: 15.12px;
+  color: aliceblue;
+  text-align: center;
+  margin: 20px 0 10px;
+  text-shadow: 1px 3px 3px rgba(69, 69, 69, 0.445);
+
+}
+.logreg-link p a{
+  color: #e18bdb;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.logreg-link p a:hover{
+  text-decoration: underline;
+}
+
+.login-sign .form-box.login {
+
+  left: 0;
+  padding: 0 40px;
+
+
+}
+
+</style>
+
+ </header>
+ 
+    <div class="login-sign">
+     <div class="form-box login">
+        <h2>Login</h2>
+    <form action="pp.php" method="POST">
+  <div class="input-box">
+    <input type="text" name="email" required>
+    <label>Username</label>
+    <i class="fa-solid fa-user"></i>
+  </div>
+
+  <div class="input-box">
+    <input type="password" name="password" required>
+    <label>Password</label>
+    <i class="fa-solid fa-lock"></i>
+  </div>
+
+  <button type="submit" class="btn">login</button>
+
+  <div class="logreg-link">
+    <p>Don't have an account? <a href="signup.html" class="register-link">sign up</a></p>
+  </div>
+</form>
+
+</div>
+
+
+</body>

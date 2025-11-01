@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="">
+</head>
+<body>
+  <div class="container">
+    <div class="info-box">
+      <div>
+    <h1 class="textback">Welcome</h1>
+  </div>
+    <h2 class="headline">sign up</h2>
+  <form action="signup.php" method="POST">
+  <div class="name-container mb-3">
+    <label for="username" class="username">username</label><br/>
+    <input type="text" id="username" name="username" placeholder="Enter Your username" required/>
+  </div>
+
+  <div class="email-container mb-3">
+    <label for="email" class="email">Email</label><br/>
+    <input type="email" id="email" name="email" placeholder="Enter Your email" required/>
+  </div>
+
+  <div class="password-container mb-3">
+    <label for="password" class="password">Password</label><br/>
+    <input type="password" id="password" name="password" placeholder="Enter Your password" required/>
+  </div>
+
+  <div class="confirm-password-container mb-3">
+    <label for="confirm_password" class="confirm-password">Confirm-password</label><br/>
+    <input type="password" id="confirm_password" name="confirm_password" placeholder="Enter Your confirm-password" required/>
+  </div>
+
+  <button type="submit">sign up</button>
+</form>
+
+
+
+ </div>
+
+
+  </div>
+
+
+<style>
+   @import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+      font-family: "Roboto Condensed", sans-serif;
+      padding: 0;
+      margin: 0;
+      box-sizing: border-box;
+}
+
+body{
+      background-image:linear-gradient(to right, rgba(83, 82, 82, 0.178),rgba(55, 54, 59, 0.801)),url(v1016-b-06.jpg);
+    background-repeat:no-repeat;
+    background-size:cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+   
+
+}
+
+
+.container{
+
+  position: relative;
+  width: 730px;
+  height: 450px;
+  background-image: linear-gradient( to left,rgba(99, 72, 180, 0.663), #68558476),url(04697e76-35e0-49a0-8b0f-a2f94f9eb2a1.jpg);
+  background-size:cover;
+  background-position:left 130px;
+  background-repeat:repeat;
+  box-shadow: 1px 2px 15px rgba(131, 47, 200, 0.722);
+  
+
+}
+
+
+.container .info-box{
+text-align:right;
+margin-right: 15px;
+padding-top: 3px;
+
+
+
+
+}
+
+.info-box .textback{
+  text-align: start;
+  margin: 45px 10px 0 -1px;
+  background-color: rgb(201, 200, 202);
+  box-shadow:-3px 2px 8px inset rgba(76, 76, 76, 0.595);
+  width: 200px;
+  padding-left: 70px;
+  border-radius: 0 17px 17px 0;
+  color: #fff;
+  text-shadow: 1px 1px 2px rgb(44, 44, 44);
+  transition: 0.7s;
+  
+}
+
+
+.info-box .textback:hover{
+   color: rgb(158, 95, 214);
+  transform: scale(1.1);
+}
+
+.info-box .headline{
+  font-size: 32px;
+      color: #fff;
+  text-shadow: 1px 1px 2px rgb(44, 44, 44);
+ margin-bottom: 20px;
+   
+  
+}
+
+
+
+form .name-container .username{
+ background: none;
+border-style: none;
+ text-align: center;
+ color: rgb(255, 255, 255);
+  font-size: 18px;
+ margin-top: 5px;
+ padding: 6px;
+  
+}
+
+form .email-container .email{
+background: none;
+border-style: none;
+ text-align: center;
+ color: rgb(255, 255, 255);
+  font-size: 18px;
+  margin-top: 5px;
+  padding: 6px;
+
+
+}
+
+form .password-container .password{
+background: none;
+border-style: none;
+ text-align: center;
+ color: rgb(255, 255, 255);
+  font-size: 18px;
+  margin-top: 5px;
+  padding: 6px;
+  
+}
+
+form .confirm-password-container .confirm-password{
+background: none;
+border-style: none;
+ text-align: center;
+ color: rgb(255, 255, 255);
+ font-size: 18px;
+ margin-top: 5px;
+ padding: 6px;
+}
+
+
+
+.username::placeholder{
+  color: rgba(235, 235, 235, 0.299);
+   text-align: right;
+   font-size: 17px;
+   border-bottom: 1px solid rgba(255, 255, 255, 0.634);
+   
+ 
+}
+
+.email::placeholder{
+ color: rgba(235, 235, 235, 0.299);
+  text-align: right;
+  font-size: 17px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.634);
+}
+
+.password::placeholder{
+ color: rgba(235, 235, 235, 0.299);
+  text-align: right;
+  font-size: 17px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.634);
+}
+
+.confirm-password::placeholder{
+ color: rgba(235, 235, 235, 0.299);
+ text-align: right;
+ font-size: 16px;
+
+border-bottom: 1px solid rgba(255, 255, 255, 0.634);
+
+}
+
+button {
+  padding: 10px ;
+  margin:auto;
+  color: rgb(61, 60, 59);
+  font-weight: 500;
+  font-size: medium;
+  background-color: rgb(205, 199, 192);
+  border-radius: 10px;
+  border: none;
+  box-shadow:1px 1px 9px inset rgb(41, 41, 41);
+  position: relative;
+  right: 5px;
+  top: 5px;
+  transition: 0.7s ease;
+  
+}
+
+button:hover{
+color: rgb(158, 130, 183);
+transform: scale(1.1);
+}
+
+
+
+
+
+</style>
+
+
+</body>
+</html>
